@@ -7,6 +7,7 @@
       "title": "Job Category",
       "type": "string",
       "description": "Category slug (e.g. software-dev, marketing, design).",
+      "editor": "textfield",
       "default": "software-dev"
     }
   },
