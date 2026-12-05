@@ -1,2 +1,3 @@
-# apify-remote-tech-jobs-signal-monitor
-Interactive calculators, financial estimators &amp; developer micro-tools
+# 💼 Remote Tech Hiring Signal & B2B Agency Lead Monitor
+
+Extracts companies actively hiring remote engineers and marketers into structured CRM-ready datasets.

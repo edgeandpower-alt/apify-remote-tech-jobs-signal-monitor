@@ -1,0 +1,16 @@
+{
+  "title": "Remote Job Signal Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "category": {
+      "title": "Job Category",
+      "type": "string",
+      "description": "Category slug (e.g. software-dev, marketing, design).",
+      "default": "software-dev"
+    }
+  },
+  "required": [
+    "category"
+  ]
+}

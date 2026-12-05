@@ -1,0 +1,14 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Remote Hiring Signal Dataset",
+  "description": "Monitor live remote tech & marketing job openings to identify actively scaling companies for B2B outbound and recruiting.",
+  "type": "object",
+  "properties": {
+    "resultsDataset": {
+      "type": "string",
+      "title": "Extracted Structured Dataset",
+      "description": "Structured JSON/CSV dataset produced by this Actor run.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
